@@ -1,31 +1,28 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
 @import 'tailwindcss';
 
 @theme {
-  --font-sans: 'DM Sans', sans-serif;
-  --font-display: 'Manrope', sans-serif;
-  --color-ink: #201a2d;
-  --color-muted: #665d74;
-  --color-brand: #642ec4;
-  --color-brand-dark: #4e209f;
-  --color-paper: #f8f7fb;
-  --color-line: #eae5f0;
+  --font-sans: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #152442;
+  --color-muted: #52617b;
+  --color-brand: #2255d3;
+  --color-line: #dce5f1;
 }
 
 @layer base {
+  body {
+    background: #f5f8fd;
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  button:not(:disabled), select {
+    cursor: pointer;
+  }
+
   html {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-  }
-
-  body {
-    min-width: 320px;
-    background: var(--color-paper);
-    color: var(--color-ink);
-  }
-
-  button:not(:disabled) {
-    cursor: pointer;
   }
 
   :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
